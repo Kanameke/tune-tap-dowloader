@@ -1,0 +1,98 @@
+{
+  "id": "twst-vol1",
+  "title": "Twisted-Wonderland Vol. 1",
+  "description": "Twisted-Wonderland DLC Song Pack, volume 1.",
+  "banner": "banner.jpg",
+  "status": "ready",
+  "note": "",
+  "songs": [
+    {
+      "file": "custom_song_10372_1.zip",
+      "title": "Piece of my World (Animation Ver.)",
+      "jp": "",
+      "artist": "Night Ravens",
+      "level": 12,
+      "jacket": "jackets/custom_song_10372_1.jpg"
+    },
+    {
+      "file": "custom_song_10410_1.zip",
+      "title": "RED HEART RAGE",
+      "jp": "",
+      "artist": "Riddle Rosehearts",
+      "level": 10,
+      "jacket": "jackets/custom_song_10410_1.jpg"
+    },
+    {
+      "file": "custom_song_10468_1.zip",
+      "title": "ggwp",
+      "jp": "",
+      "artist": "Idia Shroud",
+      "level": 10,
+      "jacket": "jackets/custom_song_10468_1.jpg"
+    },
+    {
+      "file": "custom_song_10477_2.zip",
+      "title": "Blessing",
+      "jp": "祝福",
+      "artist": "Malleus Draconia",
+      "level": 10,
+      "jacket": "jackets/custom_song_10477_2.jpg"
+    },
+    {
+      "file": "custom_song_10500.zip",
+      "title": "Yoru ni Kakeru (Seiichiro Yamashita Ver.)",
+      "jp": "夜に駆ける（山下誠一郎 Ver.）",
+      "artist": "Ace Trappola",
+      "level": 11,
+      "jacket": "jackets/custom_song_10500.jpg"
+    },
+    {
+      "file": "custom_song_10503.zip",
+      "title": "Otome Dissection (N-kun Ver.)",
+      "jp": "乙女解剖 (Nくん Ver.)",
+      "artist": "N-kun",
+      "level": 11,
+      "jacket": "jackets/custom_song_10503.jpg"
+    },
+    {
+      "file": "custom_song_10537.zip",
+      "title": "KING (Nobuhiko Okamoto Ver.)",
+      "jp": "KING (岡本信彦 Ver.)",
+      "artist": "Floyd Leech",
+      "level": 11,
+      "jacket": "jackets/custom_song_10537.jpg"
+    },
+    {
+      "file": "custom_song_10540_1.zip",
+      "title": "RAVE-UP! UP!",
+      "jp": "",
+      "artist": "Ace Trappola, Kalim Al-Asim, Ortho Shroud",
+      "level": 11,
+      "jacket": "jackets/custom_song_10540_1.jpg"
+    },
+    {
+      "file": "custom_song_10546.zip",
+      "title": "Obedience",
+      "jp": "",
+      "artist": "Heartslabyul",
+      "level": 12,
+      "jacket": "jackets/custom_song_10546.jpg"
+    },
+    {
+      "file": "custom_song_10554.zip",
+      "title": "Absolutely Beautiful",
+      "jp": "",
+      "artist": "Night Raven College",
+      "level": 12,
+      "jacket": "jackets/custom_song_10554.jpg"
+    },
+    {
+      "file": "custom_song_10556.zip",
+      "title": "Piece of my World (NRC Ver.)",
+      "jp": "",
+      "artist": "Night Raven College",
+      "level": 12,
+      "jacket": "jackets/custom_song_10556.jpg"
+    }
+  ]
+}
