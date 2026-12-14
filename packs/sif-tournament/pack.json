@@ -1,0 +1,82 @@
+{
+  "id": "sif-tournament",
+  "title": "SIF Tournament Song Pack",
+  "description": "Original SIF Tournament charts. A standalone pack, not part of the TeiK series.",
+  "banner": "banner.jpg",
+  "status": "ready",
+  "note": "",
+  "songs": [
+    {
+      "file": "custom_song_10624_1.zip",
+      "title": "Nijiiro Passions! (SIF National Tournament 2021 Exhibition Ver.)",
+      "jp": "虹色Passions! (スクフェス全国大会2021エキシビションVer.)",
+      "artist": "Nijigasaki High School Idol Club",
+      "level": 12,
+      "jacket": "jackets/custom_song_10624_1.jpg"
+    },
+    {
+      "file": "custom_song_10625.zip",
+      "title": "START!! True dreams (SIF National Tournament 2021 Exhibition Ver.)",
+      "jp": "START!! True dreams (スクフェス全国大会2021エキシビションVer.)",
+      "artist": "Liella!",
+      "level": 12,
+      "jacket": "jackets/custom_song_10625.jpg"
+    },
+    {
+      "file": "custom_song_10623.zip",
+      "title": "Fantastic Departure! (SIF National Tournament 2021 Exhibition Ver.)",
+      "jp": "Fantastic Departure! (スクフェス全国大会2021エキシビションVer.)",
+      "artist": "Aqours",
+      "level": 12,
+      "jacket": "jackets/custom_song_10623.jpg"
+    },
+    {
+      "file": "custom_song_10622_1.zip",
+      "title": "Yume Kataruyori Yume Utaou (SIF National Tournament 2022 Ver.)",
+      "jp": "ユメ語るよりユメ歌おう (スクフェス全国大会2022Ver.)",
+      "artist": "Aqours",
+      "level": 12,
+      "jacket": "jackets/custom_song_10622_1.jpg"
+    },
+    {
+      "file": "custom_song_10047_1.zip",
+      "title": "Snow Halation (SIF National Tournament Ver.)",
+      "jp": "Snow Halation (スクフェス全国大会 Ver.)",
+      "artist": "μ's",
+      "level": 12,
+      "jacket": "jackets/custom_song_10047_1.jpg"
+    },
+    {
+      "file": "custom_song_10048.zip",
+      "title": "A song for You! You? You!! (SIF National Tournament Ver.)",
+      "jp": "A song for You! You? You!! (スクフェス全国大会 Ver.)",
+      "artist": "μ's",
+      "level": 12,
+      "jacket": "jackets/custom_song_10048.jpg"
+    },
+    {
+      "file": "custom_song_10046.zip",
+      "title": "No brand girls (SIF National Tournament Ver.)",
+      "jp": "No brand girls (スクフェス全国大会 Ver.)",
+      "artist": "μ's",
+      "level": 12,
+      "jacket": "jackets/custom_song_10046.jpg"
+    },
+    {
+      "file": "custom_song_10045.zip",
+      "title": "Yuujou No Change (SIF National Tournament Ver.)",
+      "jp": "友情ノーチェンジ (スクフェス全国大会 Ver.)",
+      "artist": "μ's",
+      "level": 12,
+      "jacket": "jackets/custom_song_10045.jpg"
+    },
+    {
+      "file": "custom_song_10044.zip",
+      "title": "SKY JOURNEY (SIF National Tournament Ver.)",
+      "jp": "SKY JOURNEY (スクフェス全国大会 Ver.)",
+      "artist": "Aqours",
+      "level": 12,
+      "jacket": "jackets/custom_song_10044.jpg"
+    }
+  ]
+}
