@@ -1,0 +1,80 @@
+{
+  "id": "yohane-sunshine-in-the-mirror",
+  "title": "Yohane the Parhelion: SUNSHINE in the MIRROR DLC Pack",
+  "description": "Ten songs from Yohane the Parhelion: SUNSHINE in the MIRROR, with Japanese, romaji and English lyrics built in.",
+  "banner": "banner.jpg",
+  "status": "ready",
+  "note": "",
+  "songs": [
+    {
+      "file": "custom_song_6001.zip",
+      "title": "Genjitsu Mysterium",
+      "jp": "幻日ミステリウム",
+      "artist": "Aqours",
+      "level": 9
+    },
+    {
+      "file": "custom_song_6002.zip",
+      "title": "Kimi no Tame Boku no Tame",
+      "jp": "キミノタメボクノタメ",
+      "artist": "Aqours",
+      "level": 10
+    },
+    {
+      "file": "custom_song_6003.zip",
+      "title": "Far far away",
+      "jp": "",
+      "artist": "Yohane",
+      "level": 10
+    },
+    {
+      "file": "custom_song_6004.zip",
+      "title": "Be as one!!!",
+      "jp": "",
+      "artist": "Chika 、Dia 、Ruby",
+      "level": 10
+    },
+    {
+      "file": "custom_song_6005.zip",
+      "title": "R・E・P",
+      "jp": "",
+      "artist": "You 、Hanamaru 、Kanan",
+      "level": 9
+    },
+    {
+      "file": "custom_song_6006.zip",
+      "title": "Hey, dear my friends",
+      "jp": "",
+      "artist": "Mari 、Riko 、Yohane",
+      "level": 9
+    },
+    {
+      "file": "custom_song_6007.zip",
+      "title": "Wonder sea breeze",
+      "jp": "",
+      "artist": "Yohane、Hanamaru、Dia、Ruby、Chika、You、Kanan、Riko、Mari",
+      "level": 10
+    },
+    {
+      "file": "custom_song_6008.zip",
+      "title": "Forever U ＆ I",
+      "jp": "",
+      "artist": "Yohane",
+      "level": 10
+    },
+    {
+      "file": "custom_song_6009.zip",
+      "title": "GIRLS!!",
+      "jp": "",
+      "artist": "Yohane",
+      "level": 9
+    },
+    {
+      "file": "custom_song_6010.zip",
+      "title": "La la Yuuki no Uta",
+      "jp": "La la 勇気のうた",
+      "artist": "Yohane、Hanamaru、Dia、Ruby、Chika、You、Kanan、Riko、Mari",
+      "level": 9
+    }
+  ]
+}
